@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="DevPass — a Passaparola-style word game for developers">
+  <rect width="1280" height="420" fill="#111318"/>
+  <rect x="0.5" y="0.5" width="1279" height="419" fill="none" stroke="#2A2E37"/>
+
+  <!-- Rosco: 26 letters, a few answered, the active one ringed -->
+  <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="15" font-weight="700" text-anchor="middle" dominant-baseline="central">
+    <g transform="translate(1010 210)">
+      <!-- generated positions: radius 150, starting at the top, clockwise -->
+      <g fill="#171A20" stroke="#2A2E37" stroke-width="1.5">
+        <circle cx="0" cy="-150" r="19"/><circle cx="35.9" cy="-145.6" r="19"/><circle cx="69.7" cy="-132.8" r="19"/><circle cx="99.5" cy="-112.3" r="19"/>
+        <circle cx="123.4" cy="-85.2" r="19"/><circle cx="140.3" cy="-53.2" r="19"/><circle cx="148.9" cy="-18.1" r="19"/><circle cx="148.9" cy="18.1" r="19"/>
+        <circle cx="140.3" cy="53.2" r="19"/><circle cx="123.4" cy="85.2" r="19"/><circle cx="99.5" cy="112.3" r="19"/><circle cx="69.7" cy="132.8" r="19"/>
+        <circle cx="35.9" cy="145.6" r="19"/><circle cx="0" cy="150" r="19"/><circle cx="-35.9" cy="145.6" r="19"/><circle cx="-69.7" cy="132.8" r="19"/>
+        <circle cx="-99.5" cy="112.3" r="19"/><circle cx="-123.4" cy="85.2" r="19"/><circle cx="-140.3" cy="53.2" r="19"/><circle cx="-148.9" cy="18.1" r="19"/>
+        <circle cx="-148.9" cy="-18.1" r="19"/><circle cx="-140.3" cy="-53.2" r="19"/><circle cx="-123.4" cy="-85.2" r="19"/><circle cx="-99.5" cy="-112.3" r="19"/>
+        <circle cx="-69.7" cy="-132.8" r="19"/><circle cx="-35.9" cy="-145.6" r="19"/>
+      </g>
+      <!-- answered: correct (green), wrong (red), passed (amber, dashed) -->
+      <g stroke-width="1.5">
+        <circle cx="0" cy="-150" r="19" fill="#12251C" stroke="#3FB27F"/>
+        <circle cx="35.9" cy="-145.6" r="19" fill="#12251C" stroke="#3FB27F"/>
+        <circle cx="69.7" cy="-132.8" r="19" fill="#2A1618" stroke="#E5534B"/>
+        <circle cx="99.5" cy="-112.3" r="19" fill="#12251C" stroke="#3FB27F"/>
+        <circle cx="123.4" cy="-85.2" r="19" fill="none" stroke="#E0A83C" stroke-dasharray="4 3"/>
+        <circle cx="140.3" cy="-53.2" r="19" fill="#12251C" stroke="#3FB27F"/>
+        <circle cx="148.9" cy="-18.1" r="21" fill="#162238" stroke="#5B8DEF" stroke-width="2.5"/>
+      </g>
+      <g fill="#8A8F98">
+        <text x="0" y="-150" fill="#3FB27F">A</text><text x="35.9" y="-145.6" fill="#3FB27F">B</text><text x="69.7" y="-132.8" fill="#E5534B">C</text><text x="99.5" y="-112.3" fill="#3FB27F">D</text>
+        <text x="123.4" y="-85.2" fill="#E0A83C">E</text><text x="140.3" y="-53.2" fill="#3FB27F">F</text><text x="148.9" y="-18.1" fill="#5B8DEF">G</text><text x="148.9" y="18.1">H</text>
+        <text x="140.3" y="53.2">I</text><text x="123.4" y="85.2">J</text><text x="99.5" y="112.3">K</text><text x="69.7" y="132.8">L</text>
+        <text x="35.9" y="145.6">M</text><text x="0" y="150">N</text><text x="-35.9" y="145.6">O</text><text x="-69.7" y="132.8">P</text>
+        <text x="-99.5" y="112.3">Q</text><text x="-123.4" y="85.2">R</text><text x="-140.3" y="53.2">S</text><text x="-148.9" y="18.1">T</text>
+        <text x="-148.9" y="-18.1">U</text><text x="-140.3" y="-53.2">V</text><text x="-123.4" y="-85.2">W</text><text x="-99.5" y="-112.3">X</text>
+        <text x="-69.7" y="-132.8">Y</text><text x="-35.9" y="-145.6">Z</text>
+      </g>
+      <!-- centre: the question -->
+      <g font-family="Inter, system-ui, sans-serif" text-anchor="middle">
+        <text y="-34" font-size="11" font-weight="600" letter-spacing="2" fill="#8A8F98">STARTS WITH G</text>
+        <text y="-4" font-size="15" font-weight="500" fill="#E8E6E1">Loop that reads input, updates</text>
+        <text y="18" font-size="15" font-weight="500" fill="#E8E6E1">the state and draws a frame?</text>
+        <text y="52" font-family="JetBrains Mono, ui-monospace, monospace" font-size="20" font-weight="700" letter-spacing="3" fill="#E8E6E1">G _ _ _  L _ _ _</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- wordmark + tagline -->
+  <g font-family="JetBrains Mono, ui-monospace, monospace">
+    <rect x="80" y="92" width="64" height="64" rx="16" fill="#171A20" stroke="#2A2E37" stroke-width="1.5"/>
+    <g transform="translate(112 124)">
+      <circle cx="0" cy="-22" r="3.6" fill="#C8F560"/>
+      <circle cx="11" cy="-19" r="2.8" fill="#E8E6E1" opacity=".85"/><circle cx="19" cy="-11" r="2.8" fill="#E8E6E1" opacity=".85"/><circle cx="22" cy="0" r="2.8" fill="#E8E6E1" opacity=".85"/>
+      <circle cx="19" cy="11" r="2.8" fill="#E8E6E1" opacity=".25"/><circle cx="11" cy="19" r="2.8" fill="#E8E6E1" opacity=".25"/><circle cx="0" cy="22" r="2.8" fill="#E8E6E1" opacity=".25"/>
+      <circle cx="-11" cy="19" r="2.8" fill="#E8E6E1" opacity=".25"/><circle cx="-19" cy="11" r="2.8" fill="#E8E6E1" opacity=".25"/><circle cx="-22" cy="0" r="2.8" fill="#E8E6E1" opacity=".25"/>
+      <circle cx="-19" cy="-11" r="2.8" fill="#E8E6E1" opacity=".25"/><circle cx="-11" cy="-19" r="2.8" fill="#E8E6E1" opacity=".25"/>
+      <text x="0" y="1" font-size="18" font-weight="700" fill="#E8E6E1" text-anchor="middle" dominant-baseline="central">D</text>
+    </g>
+    <text x="164" y="137" font-size="44" font-weight="700" fill="#E8E6E1">devpass<tspan fill="#C8F560">_</tspan></text>
+  </g>
+  <g font-family="Inter, system-ui, sans-serif">
+    <text x="80" y="222" font-size="34" font-weight="600" fill="#E8E6E1">Test your <tspan fill="#C8F560">software</tspan> knowledge.</text>
+    <text x="80" y="262" font-size="19" fill="#8A8F98">26 letters · 3 minutes · 550+ tech terms · TR / EN</text>
+    <text x="80" y="292" font-size="19" fill="#8A8F98">A daily Rosco with a server-verified leaderboard.</text>
+  </g>
+  <g font-family="JetBrains Mono, ui-monospace, monospace" font-size="15" font-weight="700">
+    <rect x="80" y="324" width="220" height="44" rx="10" fill="#C8F560"/>
+    <text x="190" y="346" fill="#111318" text-anchor="middle" dominant-baseline="central">devpassgame.vercel.app</text>
+  </g>
+</svg>
